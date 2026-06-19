@@ -1,0 +1,300 @@
+=== Sample 0 ===
+In this paper we propose an edge-direct visual odometry algorithm that efficiently utilizes edge pixels to find the relative pose that minimizes the photometric error between images. . The experiments show that the presented approach significantly outperforms state-of-the-art direct and indirect methods in a variety of real-world settings, both in terms of tracking accuracy and robustness. .
+
+=== Sample 1 ===
+With the advent of deep learning, object detection drifted from a bottom-up to a top-down recognition problem. State of the art algorithms enumerate a near-exhaustive list of object locations and classify each into: object or not. . We propose a category-agnostic keypoint representation, which combines a multi-peak heatmap (StarMap) for all the keypoints and their corresponding features as 3D locations in the canonical viewpoint (CanViewFeature) defined for each instance. .
+
+=== Sample 2 ===
+An artificial agent is developed that learns to play a diverse range of classic Atari 2600 computer games directly from sensory experience, achieving a performance comparable to that of an expert human player; this work paves the way to building general-purpose learning algorithms that bridge the divide between perception and action.We evaluate the model on the challenging task of transcribing house number sequences from Google Street View images and show that it is both more accurate than the state-of-the-art convolutional networks and uses fewer parameters and less computation. .
+
+=== Sample 3 ===
+Abstract Multi-Person Tracking (MPT) is often addressed within the detection-to-association paradigm. In such approaches, human detections are first extracted in every frame and person trajectories are then recovered by a procedure of data association (usually offline). However, their performances usually degenerate in presence of detection errors, mutual interactions and occlusions. In this paper, we present a deep learning based MPT approach that learns instance-aware representations of tracked persons and robustly online infers states of the tracked persons. Specifically, we design a multi-branch neural network (MBN), which predicts the classification confidences and locations of all targets by taking a batch of candidate regions as input. In our MBN architecture, each
+
+=== Sample 4 ===
+Mobile humanoid robots have the capability of accomplishing complex tasks in human dominated environments. In order to execute a task with its arm, a robot needs to place its base reasonably first. In previous work, a positionbased reachability map solved this problem by matching a precomputed inverse kinematics database with discretized versions of the task path. However, its capability is restricted to the end effector with which the database was computed. .
+
+=== Sample 5 ===
+We train an array of large RNN language models that operate at word or character level on LM-1-Billion, CommonCrawl, SQuAD, Gutenberg Books, and a customized corpus for this task and show that diversity of training data plays an important role in test performance. Further analysis also shows that our system successfully discovers important features of the context that decide the correct answer, indicating a good grasp of commonsense knowledge. 
+
+=== Sample 6 ===
+In this work, we show that by simplifying survival analysis to median survival classification, convolutional neural networks can be trained with small batch sizes and learn features that predict survival equally well as end-to-end hazard prediction networks. Our approach outperforms the previous state of the art in a publicly available lung cancer dataset. _____ .
+
+=== Sample 7 ===
+The advent of social media has provided data and insights about how people relate to information and culture.While information is composed by bits and its fundamental building bricks are relatively well understood, the same cannot be said for culture.The fundamental cultural unit has been defined as a "meme". Memes are defined in literature as specific fundamental cultural traits, that are floating in their environment together.Just like genes carried by bodies, memes are carried by cultural manifestations like songs, buildings or pictures.Memes are studied in their competition for being successfully passed from one generation of minds to another, in different ways.In this paper we choose an empirical approach to the study of memes.We downloaded data about memes from a well-known website hosting hundreds of different memes
+
+=== Sample 8 ===
+We present results from experiments with over 1,000 images from this database using a Matlab implementation of our algorithm, as well as experiments on the go, where a Symbian C++ implementation running on a camera phone is used to recognize barcodes in daily life situations.The proposed algorithm shows a close to 100 accuracy in real life situations and yields a very good resolution dependent performance on our database, ranging from 90.5 (640 × 480) up to 99.2 (2592 × 1944). The database is freely available for other researchers.
+
+=== Sample 9 ===
+Recently, component models have received much attention from the Software Engineering research community.The goal of each of these models is to increase reuse and to simplify the implementation and composition of new software.While all these models focus on the specification and packaging of components, however, they provide almost no support for their adaptation and composition.This work still has to be done programmatically. In this paper we present Type Based Adaptation, a novel adaptation technique that uses the type information available about a component.We also describe the design and implementation of our reference implementation thereby verifying the feasibility of this approach.
+
+=== Sample 10 ===
+Inference algorithms in probabilistic programming languages (PPLs) can be thought of as interpreters, since an inference algorithm traverses a model given evidence to answer a query. .
+
+=== Sample 11 ===
+Recently, very deep convolutional neural networks (CNNs) have shown outstanding performance in object recognition and have also been the first choice for dense classification problems such as semantic segmentation. However, repeated subsampling operations like pooling or convolution striding in deep CNNs lead to a significant decrease in the initial image resolution. Here, we present RefineNet, a generic multi-path refinement network that explicitly exploits all the information available along the down-sampling process to enable high-resolution prediction using long-range residual connections. In this way, the deeper layers that capture high-level semantic features can be directly refined using fine-grained features from earlier convolutions. The architecture consists of a contracting path to capture context and
+
+=== Sample 12 ===
+Abstract: Several machine learning models, including neural networks, consistently misclassify adversarial examples---inputs formed by applying small but intentionally worst-case perturbations to examples from the dataset, such that the perturbed input results in the model outputting an incorrect answer with high confidence. Early attempts at explaining this phenomenon focused on nonlinearity and overfitting. .
+
+=== Sample 13 ===
+Given a large-scale linked document collection, such as a collection of blog posts or a research literature archive, there are two fundamental problems that have generated a lot of interest in the research community. . The effectiveness of our model is demonstrated on two blog data sets in different domains and one research paper citation data from CiteSeer.
+
+=== Sample 14 ===
+We introduce Pixie, a novel, camera based two factor authentication solution for mobile and wearable devices. A quick and familiar user action of snapping a photo is sufficient for Pixie to simultaneously perform a graphical password authentication and a physical token based authentication, yet it does not require any expensive, uncommon hardware. .
+
+=== Sample 15 ===
+It relies on specific properties of diagonal Latin squares to employ symmetry breaking techniques, and on several heuristic optimizations and bit arithmetic techniques to make use of computational power of state-of-the-art CPUs. . It is known that solving the minimum Sudoku problem can be done by checking 5,472,730,538 essentially different Sudoku grids, which can be checked independently or in parallel. However, the program Checker, written by McGuire, requires about 311 thousand years on one-core CPU to check these grids completely, according to our experimental analysis. .
+
+=== Sample 16 ===
+They continue to hold in the context of standard geophysical community models such as BP and Marmousi 2, where convergence occurs in 5 to 10 GMRES iterations. . We present a novel boundary integral formulation of the Helmholtz transmission problem for bounded composite scatterers (that is, piecewise constant material parameters in "subdomains") that directly lends itself to operator preconditioning via Calderon projectors. .
+
+=== Sample 17 ===
+We adapt multilevel, force-directed graph layout techniques to visualizing dynamic graphs in which vertices and edges are added and removed in an online fashion (i.e., unpredictably). We maintain multiple levels of coarseness using a dynamic, randomized coarsening algorithm. . The result is a dynamic graph visualizer that quickly and smoothly adapts to changes in a graph.
+
+=== Sample 18 ===
+In the time-decay model for data streams, elements of an underlying data set arrive sequentially with the recently arrived elements being more important. A common approach for handling large data sets is to maintain a , a succinct summary of the processed data that allows approximate recovery of a predetermined query. . In this paper, we introduce a compact data structure, the closed enumeration tree (CET), to maintain the most recent @math updates in the data stream.The selected itemsets contain a boundary between closed frequent itemsets and the rest of the itemsets. Concept drifts in a data stream are reflected by boundary movements in the CET.In other words, a status change of any itemset (e.g., from non-frequent
+
+=== Sample 19 ===
+For each ( i [n] ) we let ( p( F ,i) ) be the number of pairs of subsets that differ in the element i and exactly one of them is in ( F ). We implement our algorithm for the case of the normalized Banzhaf index, and we perform experiments in order to study performance and error convergence. .
+
+=== Sample 20 ===
+Recovering the latent photorealistic faces from their artistic portraits aids human perception and facial analysis. . The original algorithm transforms an image to have the style of another given image. . This paper presents a content-aware style transfer algorithm for paintings and photos of similar content using pre-trained neural network, obtaining better results than the previous work. In addition, the numerical experiments show that the style pattern and the content information is not completely separated by neural network.
+
+=== Sample 21 ===
+Theta graphs are important geometric graphs that have many applications, including wireless networking, motion planning, real-time animation, and minimum-spanning tree construction.We give closed form expressions for the average degree of theta graphs of a homogeneous Poisson point process over the plane. .
+
+=== Sample 22 ===
+The system is built by combining a 'Holojam' architecture (multiple GearVR Headsets within an OptiTrack motion capture stage) and Perception Neuron motion suits, to offer an untethered, full-room multi-person visualization experience.  . Effective data visualization is a key part of the discovery process in the era of “big data”. It is the bridge between the quantitative content of the data and human intuition, and thus an essential component of the scientific path from data into knowledge and understanding. Visualization is also essential in the data mining process, directing the choice of the applicable algorithms, and in helping to identify and remove bad data from the analysis. .
+
+=== Sample 23 ===
+Due to the increasing dependency of critical infrastructure on synchronized clocks, network time synchronization protocols have become an attractive target for attackers. We identify data origin authentication as the key security objective and suggest to employ recently proposed high-performance digital signature schemes (Ed25519 and MQQ-SIG)) as foundation of a novel set of security measures to secure multicast time synchronization. .
+
+=== Sample 24 ===
+We demonstrate the vulnerability by mounting Cross-VM Flush+Reload cache attacks in VMware VMs to recover the keys of an AES implementation of OpenSSL 1.0.1 running inside the victim VM. Furthermore, the attack works in a realistic setting where different VMs are located on separate cores.The modified flush+reload attack we present, takes only in the order of seconds to minutes to succeed in a cross-VM setting.Therefore long term co-location, as required by other fine grain attacks in the literature, are not needed.The results of this study show that there is a great security risk to OpenSSL AES implementation running on VMware cloud services when the deduplication is not disabled.We present an effective implementation
+
+=== Sample 25 ===
+Such results are useful for reasoning about preference elicitation. They help understand the complexity of tasks such as determining if a decision can be taken collectively, as well as knowing if the winner can be manipulated by appropriately ordering the agenda. ______________________ . Social choice rules are often evaluated and compared by inquiring whether they fulfill certain desirable criteria such as the Condorcet criterion, which states that an alternative should always be chosen when more than half of the voters prefer it over any other alternative. Many of these criteria can be formulated in terms of choice sets that single out reasonable alternatives based on the preferences of the voter. In this paper, we consider choice sets whose definition merely relies on the pairwise majority relation. These sets include the Copeland set,
+
+=== Sample 26 ===
+The proliferation of surveillance cameras has greatly improved the physical security of many security-critical properties including buildings, stores, and homes. However, recent surveillance camera looping attacks demonstrate new security threats - adversaries can replay a seemingly benign video feed of a place of interest while trespassing or stealing valuables without getting caught.Since wireless signals do not require line-of-sight and can traverse through walls, WiSee can enable whole-home gesture recognition using few wireless sources.Further, it achieves this goal without requiring instrumentation of the human body with sensing devices.The paper introduces two main innovations.First, it shows how one can use MIMO interference nulling to eliminate reflections off static objects and focus the receiver on a moving target.Second
+
+=== Sample 27 ===
+In this paper, we design a drug release mechanism for dynamic time division multiple access (TDMA)-based molecular communication via diffusion (MCvD). In the proposed scheme, the communication frame is divided into several time slots over each of which a transmitter nanomachine is scheduled to convey its information by releasing the molecules into the medium. .
+
+=== Sample 28 ===
+Abstract We previously introduced a voxel-based, multi-modal application of the partial least square algorithm (MMPLS) to characterize the linkage between patterns in a person's complementary complex datasets without the need to correct for multiple regional comparisons. .
+
+=== Sample 29 ===
+Policy advice is a transfer learning method where a student agent is able to learn faster via advice from a teacher. However, both this and other reinforcement learning transfer methods have little theoretical analysis. This paper formally defines a setting where multiple teacher agents can provide advice to a student and introduces an algorithm to leverage both autonomous exploration and teacher's advice. .
+
+=== Sample 30 ===
+The ability of robots to estimate their location is crucial for a wide variety of autonomous operations.In settings where GPS is unavailable, measurements of transmissions from fixed beacons provide an effective means of estimating a robot's location as it navigates. The accuracy of such a beacon-based localization system depends both on how beacons are distributed in the environment, and how the robot’s location is inferred based on noisy and potentially ambiguous measurements.We propose an approach for making these design decisions automatically and without expert supervision, by explicitly searching for the placement and inference strategies that, together, are optimal for a given environment.Since this search is computationally expensive, our approach encodes beacon placement as a differential neural layer that interfaces with a neural network for inference
+
+=== Sample 31 ===
+In recent years, deep neural networks have emerged as a dominant machine learning tool for a wide variety of application domains.However, training a deep neural network requires a large amount of labeled data, which is an expensive process in terms of time, labor and human expertise.As such, the classifiers often perform poorly on the target domain.Domain adaptation techniques aim to correct the mismatch.Existing approaches have concentrated on learning feature representations that are invariant across domains, and they often do not directly exploit low-dimensional structures that are intrinsic to many vision datasets.In this paper, we propose a new kernel-based method that takes advantage of such structures.Our geodesic flow kernel models domain shift by integrating an infinite number of subspaces that
+
+=== Sample 32 ===
+Although it shows promising results, the search process of the SCA is vulnerable to local minima maxima due to the adoption of a fixed switch probability and the bounded magnitude of the sine and cosine functions (from -1 to 1). In addition, we integrate two new operations (Le´vy flight motion and crossover) into the QLSCA to facilitate jumping out of local minorum maxima and enhance the solution diversity. . However, concerning the comparison with discrete particle swarm optimization (DPSO), there is no significant difference in performance at the 95 confidence level. On a positive note, the Q LSCA statistically outperforms the DPSO in certain configurations at the 90 confidence level,
+
+=== Sample 33 ===
+A novel class of information-theoretic divergence measures based on the Shannon entropy is introduced. Unlike the well-known Kullback divergences, the new measures do not require the condition of absolute continuity to be satisfied by the probability distributions involved. More importantly, their close relationship with the variational distance and the probability of misclassification error are established in terms of bounds. These bounds are crucial in many applications of divergence measures. The measures are also well characterized by the properties of nonnegativity, finiteness, semiboundedness, and boundedness. >
+
+=== Sample 34 ===
+Traffic congestion is a widespread problem. Dynamic traffic routing systems and congestion pricing are getting importance in recent research. Lane prediction and vehicle density estimation is an important component of such systems. We introduce a novel problem of vehicle self-positioning which involves predicting the number of lanes on the road and vehicle's position in those lanes using videos captured by a dashboard camera. .
+
+=== Sample 35 ===
+The results show that: 1) The learned policy can coherently interact with the simulated user to achieve the goal of the task (i.e. learning visual attributes of objects, e.g. colour and shape); and 2) it finds a better trade-off between classifier accuracy and tutoring costs than hand-crafted rule-based policies, including ones with dynamic policies. . We present an optimised multi-modal dialogue agent for interactive learning of visually grounded word meanings from a human tutor, trained on real human-human tutoring data. Within a life-long interactive learning period, the agent, trained using Reinforcement Learning (RL), must be able to handle natural conversations with human users and achieve good learning performance (acc
+
+=== Sample 36 ===
+This paper proposes a novel Recurrent Neural Network (RNN) language model that takes advantage of character information.We focus on character n-grams based on research in the field of word embedding construction ( 2016).
+
+=== Sample 37 ===
+The core idea is to construct a directed unweighted graph to capture the ordinal relations, and then train the hash functions using this ordinal graph to preserve the permutation relations in the Hamming space. To learn such hash functions effectively, we further relax the discrete constraints and design a stochastic gradient decent algorithm to obtain the optimal solution. Experimental results on three large-scale visual search benchmark datasets, i.e. LabelMe, Tiny100K and GIST1M, show that the proposed OCH method can achieve superior performance over the state-of-the-arts approaches. .
+
+=== Sample 38 ===
+We present SummaRuNNer, a Recurrent Neural Network (RNN) based sequence model for extractive summarization of documents and show that it achieves performance better than or comparable to state-of-the-art. Our model has the additional advantage of being very interpretable, since it allows visualization of its predictions broken up by abstract features such as information content, salience and novelty. Another novel contribution of our work is abstractive training of our extractive model that can train on human generated reference summaries alone, eliminating the need for sentence-level extractive labels.
+
+=== Sample 39 ===
+The CANDECOMP PARAFAC (CP) decomposition is a leading method for the analysis of multiway data.The standard alternating least squares algorithm for the CP decomposition (CP-ALS) involves a series of highly overdetermined linear least squares problems.We extend randomized least squares methods to tensors and show the workload of CP-ALS can be drastically reduced without a sacrifice in quality. .
+
+=== Sample 40 ===
+Experiments conducted on a real world dataset and a synthetic dataset with RGB-D videos demonstrate the ability of our method in semantic 3D scene mapping.  .
+
+=== Sample 41 ===
+MIMO technology is one of the most significant advances in the past decade to increase channel capacity and has a great potential to improve network capacity for mesh networks. In a MIMO-based mesh network, the links outgoing from each node sharing the common communication spectrum can be modeled as a Gaussian vector broadcast channel. .
+
+=== Sample 42 ===
+We extend previous work about general election-related abuse of UK MPs with two new time periods, one in late 2018 and the other in early 2019, allowing previous observations to be extended to new data and the impact of key stages in the UK withdrawal from the European Union on patterns of abuse to be explored. . We examine two networks of political communication on Twitter, comprised of more than 250,000 tweets from the six weeks leading up to the 2010 U.S. congressional midterm elections. Using a combination of network clustering algorithms and manually-annotated data we demonstrate that the network of political retweets exhibits a highly segregated partisan structure, with extremely limited connectivity between left- and right-leaning users. Surprisingly this is not the case for the
+
+=== Sample 43 ===
+This paper presents a "learning to learn" approach to figure-ground image segmentation.By exploring webly-abundant images of specific visual effects, our method can effectively learn the visual-effect internal representations in an unsupervised manner and uses this knowledge to differentiate the figure from the ground in an image.Specifically, we formulate the meta-learning process as a compositional image editing task that learns to imitate a certain visual effect and derive the corresponding internal representation.The underlying idea is that adding large fake visual data forces real samples to be close in the feature space, which, in turn, improves multiclass pixel classification.To ensure a higher quality of generated images by GANs with consequently improved pixel classification, we extend the above
+
+=== Sample 44 ===
+In many robotic domains such as flexible automated manufacturing or personal assistance, a fundamental perception task is that of identifying and localizing objects whose 3D models are known. Canonical approaches to this problem include discriminative methods that find correspondences between feature descriptors computed over the model and observed data. While these methods have been employed successfully, they can be unreliable when the feature descriptor fail to capture variations in observed data; a classic cause being occlusion. As a step towards deliberative reasoning, we present PERCH: PErception via SeaRCH, an algorithm that seeks to find the best explanation of the observed sensor data by hypothesizing possible scenes in a generative fashion. .
+
+=== Sample 45 ===
+The development of novel platforms and techniques for emerging "Big Data" applications requires the availability of real-life datasets for data-driven experiments, which are however out of reach for academic research in most cases as they are typically proprietary. A possible solution is to use synthesized datasets that reflect patterns of real ones in order to ensure high quality experimental findings. .
+
+=== Sample 46 ===
+These optimizations can give gradually-typed languages performance comparable to state-of-the-art dynamic languages, so programmers can add types to their code without affecting their programs' performance.  .
+
+=== Sample 47 ===
+We present doubly stochastic gradient MCMC, a simple and generic method for (approximate) Bayesian inference of deep generative models (DGMs) in a collapsed continuous parameter space. At each MCMC sampling step, the algorithm randomly draws a mini-batch of data samples to estimate the gradient of log-posterior and further estimates the intractable expectation over hidden variables via a neural adaptive importance sampler, where the proposal distribution is parameterized by a deep neural network and learnt jointly. .
+
+=== Sample 48 ===
+Deep neural networks often work well when they are over-parameterized and trained with a massive amount of noise and regularization, such as weight decay and dropout. Although dropout is widely used as a regularization technique for fully connected layers, it is often less effective for convolutional layers. .
+
+=== Sample 49 ===
+In this paper, we consider the problem of choosing a minimum cost set of resources for executing a specified set of jobs. Each resource is also an interval determined by its start-time and end-time; moreover, every resource has a capacity and a cost associated with it. We consider two versions of this problem. In the partial covering version, we are also given as input a number k, specifying the number of jobs that must be performed. The goal is to find a feasible solution that minimizes the sum of the costs of the selected resources and the penalties of the jobs that are not selected. .
+
+=== Sample 50 ===
+For crowded scenes, the accuracy of object-based computer vision methods declines when the images are low-resolution and objects have severe occlusions.Taking counting methods for example, almost all the recent state-of-the-art counting methods bypass explicit detection and adopt regression-based methods to directly count the objects of interest.The goal of this paper is to evaluate density maps generated by density estimation methods on a variety of crowd analysis tasks, including counting, detection, and tracking.Most existing CNN methods produce density maps with resolution that is smaller than the original images, due to the downsample strides in the convolution pooling operations.To produce an original-resolution density map, we also evaluate a classical CNN that uses a sliding window regressor
+
+=== Sample 51 ===
+In this paper, we provide a block-wise network generation pipeline called BlockQNN which automatically builds high-performance networks using the Q-Learning paradigm with epsilon-greedy exploration strategy.The optimal network block is constructed by the learning agent which is trained sequentially to choose component layers.We stack the block to construct the whole auto-generated network.To accelerate the generation process, we also propose a distributed asynchronous framework and an early stop strategy.We present benchmark results competitive with the state of the art for image classification on MNIST and CIFAR10, and for semantic segmentation on the Part Labels dataset.The experimental result shows that the proposed method can be used to automatically find the competitive CNN architecture compared with state-
+
+=== Sample 52 ===
+We consider a worst-case model in which the communication links for each round are chosen by an adversary, and nodes do not know who their neighbors for the current round are before they broadcast their messages.The model captures mobile networks and wireless networks, in which mobility and interference render communication unpredictable.In contrast to much of the existing work on dynamic networks, we do not assume that the network eventually stops changing; we require correctness and termination even in networks that change continually.We introduce a stability property called T -interval connectivity (for T >= 1), which stipulates that for every T consecutive rounds there exists a stable connected spanning subgraph.For T = 1 this means that the graph is connected in every round, but changes arbitrarily between rounds.
+
+=== Sample 53 ===
+Besides the complexity in time or in number of messages, a common approach for analyzing distributed algorithms is to look at the assumptions they make on the underlying network.We investigate this question from the perspective of network dynamics. In particular, we ask how a given property on the evolution of the network can be rigorously proven as necessary or sufficient for a given algorithm. .
+
+=== Sample 54 ===
+We present an efficient and scalable algorithm for segmenting 3D RGBD point clouds by combining depth, color, and temporal information using a multistage, hierarchical graph-based approach.Our algorithm processes a moving window over several point clouds to group similar regions over a graph, resulting in an initial over-segmentation. These regions are then merged to yield a dendrogram using agglomerative clustering via a minimum spanning tree algorithm.We apply the algorithm to image segmentation using two different kinds of local neighborhoods in constructing the graph, and illustrate the results with both real and synthetic images.The algorithm runs in time nearly linear in the number of graph edges and is also fast in practice.An important characteristic of the method is its
+
+=== Sample 55 ===
+Thermal array sensors on the other hand can provide coarse-grained tracking while preserving privacy of the subjects.The goal of the project is to facilitate motion detection and group proxemics modeling using an 8 x 8 infrared sensor array. Each of the eight x 8 pixels is a temperature reading in Fahrenheit.We collected approximately 902 scenes with different configurations of human groups and different walking directions.Based on this histogram, the proposed method tracks humans robustly to occlusions, pose variations, and background clutters.We demonstrate the effectiveness of the method through an experiment using various image sequences.We used features from connected component analysis of each background subtracted scene and performed Support Vector Machine classification to estimate number of instances of human subjects in the scene
+
+=== Sample 56 ===
+[Context.] The success of deep learning makes its usage more and more tempting in safety-critical applications. However such applications have historical standards (e.g., DO178, ISO26262) which typically do not envision the usage of machine learning. We focus in particular on of software artifacts, i.e., code modules, functions, or statements (depending on the desired granularity).
+
+=== Sample 57 ===
+In this paper we present a learning based image registration method capable of predicting 3D rigid transformations of arbitrarily oriented 2D image slices, with respect to a learned canonical atlas co-ordinate system. Only image slice intensity information is used to perform registration and canonical alignment, no spatial transform initialization is required. Our learning based registration achieves an average spatial prediction error of 7 mm on simulated data and produces qualitatively improved reconstructions for heavily moving fetuses with gestational ages of approximately 20 weeks. Our model provides a general and computationally efficient solution to the 2D 3D registration initialization problem and is suitable for real-time scenarios. .
+
+=== Sample 58 ===
+This book takes a look at fully automated, autonomous vehicles and discusses many open questions: How can autonomous vehicles be integrated into the current transportation system with diverse users and human drivers? Where do automated vehicles fall under current legal frameworks? What risks are associated with automation and how will society respond to these risks? How will the marketplace react to automated vehicles and what changes may be necessary for companies? Experts from Germany and the United States define key societ al, engineering, and mobility issues related to the automation of vehicles. They discuss the decisions programmers of automated vehicles must make to enable vehicles to perceive their environment, interact with other road users, and choose actions that may have ethical consequences. The authors further identify expectations and concerns that will form the basis for individual
+
+=== Sample 59 ===
+Our contribution is to show that the non-uniform directed dynamics solves positive linear programs.  . We describe here a mathematical model of the adaptive dynamics of a transport network of the true slime mold Physarum polycephalum, an amoeboid organism that exhibits path-finding behavior in a maze. .
+
+=== Sample 60 ===
+Abstract In recent years, attention has been focused on the relationship between black-box optimization problem and reinforcement learning problem.We define the problem of learning sub-policies in continuous state action spaces as finding a hierarchical policy that is composed of a high-level gating policy and a low-level sub-policy for execution by the agent.We present three different variants of our algorithm, designed to be suitable for a wide variety of real world robot learning tasks and evaluate our algorithms in two real robot learning scenarios as well as several simulations and comparisons.The resulting method differs significantly from previous policy gradient approaches and yields an exact update step.We describe a variant of the recently proposed Relative Entropy Policy Search algorithm and show that its regret after T episodes
+
+=== Sample 61 ===
+Although many studies on pattern matching and implementations for practical programming languages have been proposed so far, we observe that none of these studies satisfy all the criteria of practical pattern matching, which are as follows: i) efficiency of the backtracking algorithm for non-linear patterns, ii) extensibility of matching process, and iii) polymorphism in patterns. This paper aims to design a new pattern-matching-oriented programming language that satisfies all the above three criteria. .
+
+=== Sample 62 ===
+With the increasing performance of machine learning techniques in the last few years, the computer vision and robotics communities have created a large number of datasets for benchmarking object recognition tasks. These datasets cover a large spectrum of natural images and object categories, making them not only useful as a testbed for comparing machine learning approaches, but also a great resource for bootstrapping different domain-specific perception and robotic systems. .
+
+=== Sample 63 ===
+Over the last years, several authors have signaled that state of the art categorization methods fail to perform well when trained and tested on data from different databases.The general consensus in the literature is that this issue, known as domain adaptation and or dataset bias, is due to a distribution mismatch between data collections.Methods addressing it go from max-margin classifiers to learning how to modify the features and obtain a more robust representation.The large majority of these works use BOW feature descriptors, and learning methods based on image-to-image distance functions.Following the seminal work of [6], in this paper we challenge these two assumptions.We experimentally show that using the NBNN classifier over existing domain adaptation databases achieves always very strong performances
+
+=== Sample 64 ===
+The matrix will be partitioned by blocks of rows or blocks of columns.The generalized inverses of the blocks are then used as data to Jacobi- and SOR-types of iterative schemes.It is shown that the methods based on partitioning by rows converge towards the minimum norm solution of a consistent linear system.For the case with two blocks explicit expressions for the optimal values of the iteration parameters are obtained.Finally an application is given to the linear system that arises from reconstruction of a two-dimensional object by its one-dimensional projections. .
+
+=== Sample 65 ===
+The distributed computing stack handles the concurrency and communication, thus letting models be trained or deployed to a single GPU, multiple GPUs, or a distributed environment without affecting how a model is specified in the programming paradigm stack. Lastly, the distributed deployment stack handles how the distributed computing is deployed, thus decoupling the research prototype environment with the actual production environment, and is able to dynamically allocate computing resources, so development (Devs) and operations (Ops) could be separated. .
+
+=== Sample 66 ===
+The modularization of Service Function Chains (SFCs) in Network Function Virtualization (NFV) could introduce significant performance overhead and resource efficiency degradation due to introducing frequent packet transfer and consuming much more hardware resources. .
+
+=== Sample 67 ===
+Source code authorship attribution is a significant privacy threat to anonymous code contributors. However, it may also enable attribution of successful attacks from code left behind on an infected system, or aid in resolving copyright, copyleft, and plagiarism issues in the programming fields. In this work, we investigate machine learning methods to de-anonymize source code authors of C C++ using coding style. Our Code Stylometry Feature Set is a novel representation of coding style found in source code that reflects coding style from properties derived from abstract syntax trees. Our random forest and abstract syntax tree-based approach attributes more authors (1,600 and 250) with significantly higher accuracy (94 and 98 ) on a larger data set (Google Code Jam) than
+
+=== Sample 68 ===
+Predicting a person's gender based on the iris texture has been explored by several researchers.This paper considers several dimensions of experimental work on this problem, including person-disjoint train and test, and the effect of cosmetics on eyelash occlusion and imperfect segmentation.We also consider the use of multi-layer perceptron and convolutional neural networks as classifiers, comparing the use with data-driven and hand-crafted features.Our results suggest that the gender-from-iris problem is more difficult than has so far been appreciated.Estimating accuracy using a mean of N person-distjoint trains and test partitions, and considering the effect on makeup - a combination of experimental conditions not present in any previous work
+
+=== Sample 69 ===
+Identity recognition from ear images is an active field of research within the biometric community.The ability to capture ear images from a distance and in a covert manner makes ear recognition technology an appealing choice for surveillance and security applications as well as related application domains.In contrast to other biometric modalities, where large datasets captured in uncontrolled settings are readily available, datasets of ear images are still limited in size and mostly of laboratory-like quality.As a consequence, ear recognition has not benefited yet from advances in deep learning and convolutional neural networks (CNNs) and is still lacking behind other modalities that experienced significant performance gains owing to deep recognition technology.In this paper we address this problem and aim at building a CNNbased ear recognition model
+
+=== Sample 70 ===
+This makes the ability to generate explanations for the response to stimuli challenging.The importance of explaining black box models has become increasingly important given the prevalence of AI and ML systems and the need to build legal and regulatory frameworks around them.Such explanations can also increase trust in these uncertain systems.In our paper we present RICE, a method for generating explanations of the behaviour of Black Box Models by (1) probing a model to extract model output examples using sensitivity analysis; (2) applying CNPInduce to generate logic programs based on critical input-output pairs; (3) interpreting the target program as a human-readable explanation.We demonstrate the application of our method by generating explanations for an artificial neural network trained to follow simple traffic rules in a
+
+=== Sample 71 ===
+Generative Adversarial Networks have shown impressive results for the task of object translation, including face-to-face translation. A key component behind the success of recent approaches is the self-consistency loss, which encourages a network to recover the original input image when the output generated for a desired attribute is itself passed through the same network, but with the target attribute inverted. . We show results on image style transfer, where a feed-forward network is trained to solve the optimization problem proposed by in real-time.Compared to the optimization-based method, our network gives similar qualitative results but is three orders of magnitude faster.We also experiment with single-image super-resolution, where replacing a per-pixel loss with a perceptual loss
+
+=== Sample 72 ===
+In this paper, computational aspects of the panel aggregation problem are addressed.Motivated primarily by applications of risk assessment, an algorithm is developed for aggregating large corpora of internally incoherent probability assessments.The algorithm is characterized by a provable performance guarantee, and is demonstrated to be orders of magnitude faster than existing tools when tested on several real-world data-sets.In addition, unexpected connections between research in risk assessment and wireless sensor networks are exposed, as several key ideas are illustrated to be useful in both fields. .
+
+=== Sample 73 ===
+Although deep learning has produced dazzling successes for applications of image, speech, and video processing in the past few years, most trainings are with suboptimal hyper-parameters, requiring unnecessarily long training times. .
+
+=== Sample 74 ===
+In this paper we investigate the use of Langevin Monte Carlo methods on the probability simplex and propose a new method, Stochastic gradient Riemannian Langevin dynamics, which is simple to implement and can be applied to large scale data.We apply this method to latent Dirichlet allocation in an online mini-batch setting, and demonstrate that it achieves substantial performance improvements over the state of the art online variational Bayesian methods. 
+
+=== Sample 75 ===
+Abstract Multi-Person Tracking (MPT) is often addressed within the detection-to-association paradigm. In such approaches, human detections are first extracted in every frame and person trajectories are then recovered by a procedure of data association (usually offline). However, their performances usually degenerate in presence of detection errors, mutual interactions and occlusions. In this paper, we present a deep learning based MPT approach that learns instance-aware representations of tracked persons and robustly online infers states of the tracked persons. Specifically, we design a multi-branch neural network (MBN), which predicts the classification confidences and locations of all targets by taking a batch of candidate regions as input. In our MBN architecture, each
+
+=== Sample 76 ===
+Learning-based color enhancement approaches typically learn to map from input images to retouched images.Most of existing methods require expensive pairs of input-retouched images or produce results in a non-interpretable way.In this paper, we present a deep reinforcement learning (DRL) based method for color enhancement to explicitly model the step-wise nature of human retouching process.We cast a color enhancement process as a Markov Decision Process where actions are defined as global color adjustment operations.Then we train our agent to learn the optimal global enhancement sequence of the actions.In addition, we presented a 'distort-and-recover' training scheme which only requires high-quality reference images for training instead of input and retouched image pairs
+
+=== Sample 77 ===
+Recent advances in deep learning have made the use of large, deep neural networks with tens of millions of parameters suitable for a number of applications that require real-time processing. . We observe that the inherent classification difficulty varies widely across inputs in real-world datasets; only a small fraction of the inputs truly require the full computational effort of the classifier, while the large majority can be classified correctly with very low effort. Yet, state-of-the-art classification algorithms expend equal effort on all inputs, irrespective of their difficulty. To address this inefficiency, we introduce the concept of scalable-effort classifiers, or classifiers that dynamically adjust their computational effort depending on the difficulty of the input data, while maintaining the same level of accuracy
+
+=== Sample 78 ===
+Inspired by the analogy between network representation learning and text modeling, we propose a unified NRL framework by introducing community information of vertices, named as Community-enhanced Network Representation Learning (CNRL). CNRL simultaneously detects community distribution of each vertex and learns embeddings of both vertices and communities. Moreover, the proposed community enhancement mechanism can be applied to various existing NRL models. . The recently introduced continuous Skip-gram model is an efficient method for learning high-quality distributed vector representations that capture a large number of precise syntactic and semantic word relationships. In this paper we present several extensions that improve both the quality of the vectors and the training speed. By subsampling of the frequent words we obtain significant speedup and also learn
+
+=== Sample 79 ===
+The recently introduced continuous Skip-gram model is an efficient method for learning high-quality distributed vector representations that capture a large number of precise syntactic and semantic word relationships. In this paper we present several extensions that improve both the quality of the vectors and the training speed. .
+
+=== Sample 80 ===
+Compressed sensing is designed to measure sparse signals directly in a compressed form. However, most signals of interest are only “approximately sparse”, i.e. even though the signal contains only a small fraction of relevant (large) components the other components are not strictly equal to zero, but are only close to zero.In this paper we model the approximately sparse signal with a Gaussian distribution of small components, and we study its compressed sensing with dense random matrices.We use replica calculations to determine the mean-squared error of the Bayes-optimal reconstruction for such signals, as a function of the variance of the small components.We then use the G-AMP algorithm and we quantify the region of parameters for which this
+
+=== Sample 81 ===
+Clickbait posts are short catchy phrases that attract a user's attention to click to an article. The approach is based on a machine learning (ML) classifier capable of distinguishing between clickbait and legitimate posts published in OSM. .
+
+=== Sample 82 ===
+The VampPrior consists of a mixture distribution (e.g., a mixture of Gaussians) with components given by variational posteriors conditioned on learnable pseudo-inputs.We further extend this prior to a two layer hierarchical model and show that this architecture with a coupled prior and posterior, learns significantly better models. The model also avoids the usual local optima issues related to useless latent dimensions that plague VAEs. .
+
+=== Sample 83 ===
+We focus on the eRisk 2018 dataset, which represents users as a sequence of their written online contributions. We implement four RNN-based systems to classify the users. We explore several aggregations methods to combine predictions on individual posts. Our best model reads through all writings of a user in parallel but uses an attention mechanism to prioritize the most important ones at each timestep.
+
+=== Sample 84 ===
+This paper presents a study on the use of Convolutional Neural Networks for camera relocalisation and its application to map compression.We evaluate this approach in a series of publicly available datasets over a number of CNN architectures with different sizes, both in complexity and number of layers. .
+
+=== Sample 85 ===
+In this paper, we propose an end to end joint radio and virtual network function (VNF) resource allocation for next-generation networks providing different types of services with different requirements in term of latency and data rate.We consider both the access and core parts of the network and formulate a novel optimization problem whose aim is to perform the radio resource allocation jointly with VNF embedding, scheduling, and resource allocation such that the network cost, defined as the consumed energy and the number of utilized network servers, is minimized. The proposed optimization problem is non-convex, NP-hard, and mathematically intractable, and hence, we use an alternative search method (ASM) to decouple the main problem into some sub-pro
+
+=== Sample 86 ===
+This paper presents the difficulties involved in the construction of such a multimodal emotion database and the different protocols that have been used to cope with these difficulties. It describes the experimental setup used for the experiments and includes a section related to the segmentation and selection of the video samples, in such a way that the database contains only video sequences carrying the desired affective information.This database is made publicly available for scientific research purposes. .
+
+=== Sample 87 ===
+The focus of our work is speeding up evaluation of deep neural networks in retrieval scenarios, where conventional architectures may spend too much time on negative examples.We propose to replace a monolithic network with our novel cascade of feature-sharing deep classifiers, called OnionNet, where subsequent stages may add both new layers as well as new feature channels to the previous ones.Importantly, intermediate feature maps are shared among classifiers preventing them from the necessity of being recomputed.To accomplish this, the model is trained end-to-end in a principled way under a joint loss.We validate our approach in theory and on a synthetic benchmark.As a result demonstrated in three applications (patch matching, object detection, and image retrieval), our cascade can
+
+=== Sample 88 ===
+While computers can now describe the content of natural images, in this paper we examine whether they can understand the closure-driven narratives conveyed by stylized artwork and dialogue in comic book panels.We collect a dataset, COMICS, that consists of over 1.2 million panels (120 GB) paired with automatic textbox transcriptions.An in-depth analysis of COMICS demonstrates that neither text nor image alone can tell a comic book story, so a computer must understand both modalities to keep up with the plot.We introduce three cloze-style tasks that ask models to predict narrative and character-centric aspects of a panel given n preceding panels as context.Various deep neural architectures underperform human baselines on these tasks, suggesting that COM
+
+=== Sample 89 ===
+Incremental learning (IL) is an important task aimed at increasing the capability of a trained model, in terms of the number of classes recognizable by the model. The key problem in this task is the requirement of storing data (e.g. images) associated with existing classes, while teaching the classifier to learn new classes. However, this is impractical as it increases the memory requirement at every incremental step, which makes it impossible to implement IL algorithms on edge devices with limited memory. . We show state-of-the-art performance and, for the first time, the ability to adapt the importance of the parameters based on unlabeled data towards what the network needs (not) to forget, which may vary depending on test conditions.
+
+=== Sample 90 ===
+A common way to deal with the user modeling problem is to manually extract all kinds of aggregated features over the heterogeneous behaviors, which may fail to fully represent the data itself due to limited human instinct. Recent works usually use RNN-based methods to give an overall embedding of a behavior sequence, which then could be exploited by the downstream applications. However, this can only preserve very limited information, or aggregated memories of a person. .
+
+=== Sample 91 ===
+When installing network intrusion detection systems (NIDSs), operators are faced with a large number of parameters and analysis options for tuning trade-offs between detection accuracy versus resource requirements. . Such valuations take into consideration the knowledge on common attack graphs and experienced system attacks and are used to configure an IDS optimally at its default state by solving a knapsack optimization problem.
+
+=== Sample 92 ===
+The recent approval of the General Data Protection Regulation (GDPR) imposes new data protection requirements on data controllers and processors with respect to the processing of European Union (EU) residents' data. These requirements consist of a single set of rules that have binding legal status and should be enforced in all EU member states. . Our implementations show in practice the feasibility and limitations of contracts for the purposes identified in this paper.
+
+=== Sample 93 ===
+Accurate identification and localization of abnormalities from radiology images play an integral part in clinical diagnosis and treatment planning.Building a highly accurate prediction model for these tasks usually requires a large number of images manually annotated with labels and finding sites of abnormalities.In reality, however, such annotated data are expensive to acquire, especially the ones with location annotations.We propose a novel dual-attention model that facilitates high-level interactions between visual and semantic information and effectively distills useful features for prediction.In the testing stage, TandemNet can make accurate image prediction with an optional report text input.It also interprets its prediction by producing attention on the image and text informative feature pieces, and further generating diagnostic report paragraphs.Based on a pathological bladder
+
+=== Sample 94 ===
+The key requirement for such data integration is that owners of such data need to cooperate in a competitive landscape in most of the cases.The research challenge in developing a query processing solution is that the answers to the queries need to be provided while preserving the privacy of the data sources.In general, allowing unrestricted read access to the whole data may give rise to potential vulnerabilities as well as may have legal implications.Therefore, there is a need for privacy preserving database operations for querying data residing at different parties.In this paper, we propose a new query processing technique using third parties in a peer-to-peer system.We propose and evaluate two different protocols for various database operations.Our scheme is able to answer queries without revealing any useful information to the
+
+=== Sample 95 ===
+Visual question answering (VQA) systems are emerging from a desire to empower users to ask any natural language question about visual content and receive a valid answer in response. However, close examination of the VQA problem reveals an unavoidable, entangled problem that multiple humans may or may not always agree on a single answer to a visual question. .
+
+=== Sample 96 ===
+These methods use random sampling to identify a subspace that captures most of the action of a matrix. The input matrix is then compressed—either explicitly or implicitly—to this subspace, and the reduced matrix is manipulated deterministically to obtain the desired low-rank factorization. In many cases, this approach beats its classical competitors in terms of accuracy, robustness, and or speed. .
+
+=== Sample 97 ===
+We propose to use a heteroscedastic dropout (i.e. dropout with a varying variance) and make the variance of the dropout a function of privileged information. Intuitively, this corresponds to using the privileged information to control the uncertainty of the model output. We perform experiments using CNNs and RNNs for the tasks of image classification and machine translation. Our method significantly increases the sample efficiency during learning, resulting in higher accuracy with a large margin when the number of training examples is limited. .
+
+=== Sample 98 ===
+The majority of existing solutions to the Multi-Target Tracking (MTT) problem do not combine cues over a long period of time in a coherent fashion.In this paper, we present an online method that encodes long-term temporal dependencies across multiple cues.Based on intuitions drawn from recursive least squares, Bilinear LSTM stores building blocks of a linear predictor in its memory, which is then coupled with the input in a multiplicative manner, instead of the additive coupling in conventional LSTMs approaches.Such coupling resembles an online learned classifier regressor at each time step, which we have found to improve performances in using the model.We also propose novel data augmentation approaches to efficiently train recurrent models that score object tracks on
+
+=== Sample 99 ===
+Such discriminative models are non-causal: the training procedure is unaware of the causal structure of the interaction between the expert and the environment. We show that causal confusion occurs in several benchmark control domains as well as realistic driving settings, and validate our solution against DAgger and other baselines and ablations.
+
